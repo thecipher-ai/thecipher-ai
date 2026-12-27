@@ -2,6 +2,8 @@
 
 AI Engineer and Vice President of the UMT Inter AI Club.
 
+**[See my portfolio](https://portfolio-indol-ten-xvq68ib6ke.vercel.app)**
+
 ### Collaborative projects
 
 **[SignBridge](https://github.com/mohtashimshahid/SignBridge)**: a two-way sign language translator for American and Pakistan Sign Language. It turns webcam signing into speech, and text or voice into sign videos. Research prototype.
