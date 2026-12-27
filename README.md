@@ -1,6 +1,6 @@
 ### Hi, I'm Mohtashim Shahid
 
-BS Artificial Intelligence student at UMT, Lahore, and Vice President of the UMT Inter AI Club.
+AI Engineer and Vice President of the UMT Inter AI Club.
 
 ### Collaborative projects
 
