@@ -2,7 +2,7 @@
 
 AI Engineer and Vice President of the UMT Inter AI Club.
 
-**[See my portfolio](https://portfolio-indol-ten-xvq68ib6ke.vercel.app)**
+**[See my portfolio](https://mohtashim-shahid.vercel.app)**
 
 ### Collaborative projects
 
